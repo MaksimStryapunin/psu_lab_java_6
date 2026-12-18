@@ -90,11 +90,11 @@ public class Main {
     private static void cascade() {
         List<sub_task> taskList = List.of(
                 new task1_1(),
-                new task1_1(),
-                new task1_1(),
-                new task1_1(),
-                new task1_1(),
-                new task1_1(),
+                new task1_2(),
+                new task1_3(),
+                new task1_4(),
+                new task1_5(),
+                new task1_6(),
                 new task2_4(),
                 new task2_2()
         );
